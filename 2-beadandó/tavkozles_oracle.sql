@@ -1,6 +1,7 @@
 -- =====================================================================
 --  Távközlési cégek nyilvántartása – Adatbázisok beadandó
 --  ORACLE verzió (Oracle APEX SQL Workshop / SQL Developer)
+--  Készítette: Spirkó Balázs (LSAFFI)
 --  (A cégnevek és adatok fiktívek.)
 -- =====================================================================
 
